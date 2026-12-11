@@ -159,8 +159,9 @@ a:hover { color: var(--rust-dark); }
 .sponsor-label { text-transform: uppercase; letter-spacing: .1em; font-size: .75rem; font-weight: 600; color: var(--ink-soft); margin: 0 0 12px; }
 .sponsor-logos { display: flex; align-items: center; justify-content: center; gap: 36px; flex-wrap: wrap; }
 .sponsor { display: inline-flex; align-items: center; text-decoration: none; }
-.sponsor img { height: 64px; width: auto; max-width: 240px; object-fit: contain; }
+.sponsor img { height: 72px; width: auto; max-width: 100%; object-fit: contain; }
 .sponsor-name { font-family: "Fraunces", serif; font-weight: 700; font-size: 1.35rem; color: var(--ink); padding: 6px 4px; }
 .sponsor-divider { width: 1px; align-self: stretch; background: var(--line); }
 @media (max-width: 700px) { .sponsor-divider { display: none; } .sponsors-inner { gap: 28px; } }
 .footer-sub { margin-top: 6px !important; opacity: .8; }
+@media (max-width: 700px) { .sponsor img { height: 56px; } }
